@@ -1,7 +1,7 @@
 {
   "ARS": {
     "classic": {
-      "Rbase": 1800,
+      "Rbase": 1950,
       "Rcambio": 1.0,
       "Rdifer": 0,
       "Mmin": 37000,
@@ -37,7 +37,7 @@
       "order": 2
     },
     "mlc": {
-      "Rbase": 1750,
+      "Rbase": 1850,
       "Rcambio": 1,
       "Rdifer": 0,
       "Mmin": 10000,
