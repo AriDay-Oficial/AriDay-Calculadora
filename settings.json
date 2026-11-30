@@ -25,7 +25,7 @@
       "order": 1
     },
     "cup_electronic": {
-      "Rbase": 1600,
+      "Rbase": 1780,
       "Rcambio": 910,
       "Rdifer": 0.02,
       "Mmin": 10000,
