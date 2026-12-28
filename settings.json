@@ -14,7 +14,7 @@
     },
     "cup_cash": {
       "Rbase": 1700,
-      "Rcambio": 800,
+      "Rcambio": 820,
       "Rdifer": 0.02,
       "Mmin": 10000,
       "Mmax": 100000,
